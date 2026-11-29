@@ -887,7 +887,7 @@
       "principal_type": "User",
       "pinned_by_publication": false,
       "pinned_by_user": false,
-      "liked_count": 213,
+      "liked_count": 212,
       "is_suspending_private": false,
       "title": "CSRF(Cross-Site Request Forgery)攻撃について",
       "user": {
@@ -954,7 +954,7 @@
       "principal_type": "User",
       "pinned_by_publication": false,
       "pinned_by_user": false,
-      "liked_count": 11,
+      "liked_count": 10,
       "is_suspending_private": false,
       "title": "Ebitengineでビジュアルリグレッションテストをやる",
       "user": {
@@ -1709,7 +1709,7 @@
       "principal_type": "User",
       "pinned_by_publication": false,
       "pinned_by_user": false,
-      "liked_count": 49,
+      "liked_count": 48,
       "is_suspending_private": false,
       "title": "HTML+jQueryでできたLPをwebpack+TypeScript+Cypressで楽しく保守する",
       "user": {
