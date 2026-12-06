@@ -2,6 +2,326 @@
   "pullRequests": [
     {
       "node": {
+        "id": "PR_kwDOV-u2Jc8AAAABTbep8g",
+        "number": 7,
+        "title": "公式Renovate Appと標準自動マージを導入する",
+        "mergedAt": "2026-12-02T02:54:04Z",
+        "permalink": "https://github.com/yktakaha4/echonet-lite-exporter/pull/7",
+        "additions": 103,
+        "deletions": 0,
+        "changedFiles": 3,
+        "repository": {
+          "id": "R_kgDOV-u2JQ",
+          "nameWithOwner": "yktakaha4/echonet-lite-exporter",
+          "url": "https://github.com/yktakaha4/echonet-lite-exporter",
+          "owner": {
+            "login": "yktakaha4"
+          },
+          "isFork": false,
+          "stargazerCount": 0,
+          "languages": {
+            "edges": [
+              {
+                "node": {
+                  "name": "Go",
+                  "color": "#00ADD8"
+                },
+                "size": 64700
+              },
+              {
+                "node": {
+                  "name": "Dockerfile",
+                  "color": "#384d54"
+                },
+                "size": 311
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "node": {
+        "id": "PR_kwDOV-u2Jc8AAAABSutBkw",
+        "number": 6,
+        "title": "Document automatic version bump decisions for coding agents",
+        "mergedAt": "2026-11-29T14:59:18Z",
+        "permalink": "https://github.com/yktakaha4/echonet-lite-exporter/pull/6",
+        "additions": 29,
+        "deletions": 0,
+        "changedFiles": 1,
+        "repository": {
+          "id": "R_kgDOV-u2JQ",
+          "nameWithOwner": "yktakaha4/echonet-lite-exporter",
+          "url": "https://github.com/yktakaha4/echonet-lite-exporter",
+          "owner": {
+            "login": "yktakaha4"
+          },
+          "isFork": false,
+          "stargazerCount": 0,
+          "languages": {
+            "edges": [
+              {
+                "node": {
+                  "name": "Go",
+                  "color": "#00ADD8"
+                },
+                "size": 64700
+              },
+              {
+                "node": {
+                  "name": "Dockerfile",
+                  "color": "#384d54"
+                },
+                "size": 311
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "node": {
+        "id": "PR_kwDOV-u2Jc8AAAABSuhBbw",
+        "number": 5,
+        "title": "Publish versioned images and GitHub releases when VERSION changes",
+        "mergedAt": "2026-11-29T14:36:34Z",
+        "permalink": "https://github.com/yktakaha4/echonet-lite-exporter/pull/5",
+        "additions": 85,
+        "deletions": 3,
+        "changedFiles": 3,
+        "repository": {
+          "id": "R_kgDOV-u2JQ",
+          "nameWithOwner": "yktakaha4/echonet-lite-exporter",
+          "url": "https://github.com/yktakaha4/echonet-lite-exporter",
+          "owner": {
+            "login": "yktakaha4"
+          },
+          "isFork": false,
+          "stargazerCount": 0,
+          "languages": {
+            "edges": [
+              {
+                "node": {
+                  "name": "Go",
+                  "color": "#00ADD8"
+                },
+                "size": 64700
+              },
+              {
+                "node": {
+                  "name": "Dockerfile",
+                  "color": "#384d54"
+                },
+                "size": 311
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "node": {
+        "id": "PR_kwDOV-u2Jc8AAAABSl4o6A",
+        "number": 4,
+        "title": "Expose installation location and product code for dashboard names",
+        "mergedAt": "2026-11-28T23:25:39Z",
+        "permalink": "https://github.com/yktakaha4/echonet-lite-exporter/pull/4",
+        "additions": 61,
+        "deletions": 3,
+        "changedFiles": 3,
+        "repository": {
+          "id": "R_kgDOV-u2JQ",
+          "nameWithOwner": "yktakaha4/echonet-lite-exporter",
+          "url": "https://github.com/yktakaha4/echonet-lite-exporter",
+          "owner": {
+            "login": "yktakaha4"
+          },
+          "isFork": false,
+          "stargazerCount": 0,
+          "languages": {
+            "edges": [
+              {
+                "node": {
+                  "name": "Go",
+                  "color": "#00ADD8"
+                },
+                "size": 64700
+              },
+              {
+                "node": {
+                  "name": "Dockerfile",
+                  "color": "#384d54"
+                },
+                "size": 311
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "node": {
+        "id": "PR_kwDOV-u2Jc8AAAABSkz2cw",
+        "number": 3,
+        "title": "Remove docs and use ci.yaml for verification and publication",
+        "mergedAt": "2026-11-28T15:36:27Z",
+        "permalink": "https://github.com/yktakaha4/echonet-lite-exporter/pull/3",
+        "additions": 9,
+        "deletions": 143,
+        "changedFiles": 3,
+        "repository": {
+          "id": "R_kgDOV-u2JQ",
+          "nameWithOwner": "yktakaha4/echonet-lite-exporter",
+          "url": "https://github.com/yktakaha4/echonet-lite-exporter",
+          "owner": {
+            "login": "yktakaha4"
+          },
+          "isFork": false,
+          "stargazerCount": 0,
+          "languages": {
+            "edges": [
+              {
+                "node": {
+                  "name": "Go",
+                  "color": "#00ADD8"
+                },
+                "size": 64700
+              },
+              {
+                "node": {
+                  "name": "Dockerfile",
+                  "color": "#384d54"
+                },
+                "size": 311
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "node": {
+        "id": "PR_kwDOV-u2Jc8AAAABShawiw",
+        "number": 2,
+        "title": "Publish tested amd64 and arm64 images to GHCR",
+        "mergedAt": "2026-11-28T07:47:22Z",
+        "permalink": "https://github.com/yktakaha4/echonet-lite-exporter/pull/2",
+        "additions": 105,
+        "deletions": 7,
+        "changedFiles": 3,
+        "repository": {
+          "id": "R_kgDOV-u2JQ",
+          "nameWithOwner": "yktakaha4/echonet-lite-exporter",
+          "url": "https://github.com/yktakaha4/echonet-lite-exporter",
+          "owner": {
+            "login": "yktakaha4"
+          },
+          "isFork": false,
+          "stargazerCount": 0,
+          "languages": {
+            "edges": [
+              {
+                "node": {
+                  "name": "Go",
+                  "color": "#00ADD8"
+                },
+                "size": 64700
+              },
+              {
+                "node": {
+                  "name": "Dockerfile",
+                  "color": "#384d54"
+                },
+                "size": 311
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "node": {
+        "id": "PR_kwDOV-u2Jc8AAAABShR2oQ",
+        "number": 1,
+        "title": "Make README an options-first usage guide",
+        "mergedAt": "2026-11-28T07:25:12Z",
+        "permalink": "https://github.com/yktakaha4/echonet-lite-exporter/pull/1",
+        "additions": 194,
+        "deletions": 205,
+        "changedFiles": 2,
+        "repository": {
+          "id": "R_kgDOV-u2JQ",
+          "nameWithOwner": "yktakaha4/echonet-lite-exporter",
+          "url": "https://github.com/yktakaha4/echonet-lite-exporter",
+          "owner": {
+            "login": "yktakaha4"
+          },
+          "isFork": false,
+          "stargazerCount": 0,
+          "languages": {
+            "edges": [
+              {
+                "node": {
+                  "name": "Go",
+                  "color": "#00ADD8"
+                },
+                "size": 64700
+              },
+              {
+                "node": {
+                  "name": "Dockerfile",
+                  "color": "#384d54"
+                },
+                "size": 311
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "node": {
+        "id": "PR_kwDOTyUA0c8AAAABRlD1QQ",
+        "number": 16,
+        "title": "直近の会話から作業の依存関係を整理するスキルを追加",
+        "mergedAt": "2026-11-24T15:02:24Z",
+        "permalink": "https://github.com/yktakaha4/skills/pull/16",
+        "additions": 151,
+        "deletions": 0,
+        "changedFiles": 4,
+        "repository": {
+          "id": "R_kgDOTyUA0Q",
+          "nameWithOwner": "yktakaha4/skills",
+          "url": "https://github.com/yktakaha4/skills",
+          "owner": {
+            "login": "yktakaha4"
+          },
+          "isFork": false,
+          "stargazerCount": 0,
+          "languages": {
+            "edges": [
+              {
+                "node": {
+                  "name": "Shell",
+                  "color": "#89e051"
+                },
+                "size": 1147
+              },
+              {
+                "node": {
+                  "name": "Makefile",
+                  "color": "#427819"
+                },
+                "size": 882
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "node": {
         "id": "PR_kwDOTyUA0c8AAAABQlHfag",
         "number": 15,
         "title": "GitHubからスキルを更新するスキルを追加",
@@ -923,7 +1243,7 @@
             "login": "argoproj"
           },
           "isFork": false,
-          "stargazerCount": 2395,
+          "stargazerCount": 2399,
           "languages": {
             "edges": [
               {
@@ -2369,7 +2689,7 @@
             "login": "zenn-dev"
           },
           "isFork": false,
-          "stargazerCount": 748,
+          "stargazerCount": 746,
           "languages": {
             "edges": [
               {
@@ -2377,14 +2697,14 @@
                   "name": "TypeScript",
                   "color": "#3178c6"
                 },
-                "size": 711191
+                "size": 822337
               },
               {
                 "node": {
                   "name": "SCSS",
                   "color": "#c6538c"
                 },
-                "size": 18926
+                "size": 18990
               },
               {
                 "node": {
@@ -2398,7 +2718,7 @@
                   "name": "JavaScript",
                   "color": "#f1e05a"
                 },
-                "size": 12023
+                "size": 12173
               },
               {
                 "node": {
@@ -2498,7 +2818,7 @@
             "login": "grafana"
           },
           "isFork": false,
-          "stargazerCount": 3703,
+          "stargazerCount": 3729,
           "languages": {
             "edges": [
               {
@@ -2506,14 +2826,14 @@
                   "name": "Go",
                   "color": "#00ADD8"
                 },
-                "size": 13049125
+                "size": 13329971
               },
               {
                 "node": {
                   "name": "Jsonnet",
                   "color": "#0064bd"
                 },
-                "size": 165928
+                "size": 169834
               },
               {
                 "node": {
@@ -2527,14 +2847,14 @@
                   "name": "Makefile",
                   "color": "#427819"
                 },
-                "size": 37107
+                "size": 39255
               },
               {
                 "node": {
                   "name": "Shell",
                   "color": "#89e051"
                 },
-                "size": 29278
+                "size": 29341
               },
               {
                 "node": {
@@ -3002,7 +3322,7 @@
             "login": "github"
           },
           "isFork": false,
-          "stargazerCount": 13655,
+          "stargazerCount": 13673,
           "languages": {
             "edges": [
               {
@@ -3830,7 +4150,7 @@
             "login": "GoogleCloudPlatform"
           },
           "isFork": false,
-          "stargazerCount": 978,
+          "stargazerCount": 980,
           "languages": {
             "edges": [
               {
@@ -3838,28 +4158,28 @@
                   "name": "Go Template",
                   "color": "#00ADD8"
                 },
-                "size": 5822758
+                "size": 6020842
               },
               {
                 "node": {
                   "name": "Go",
                   "color": "#00ADD8"
                 },
-                "size": 1864946
+                "size": 1929659
               },
               {
                 "node": {
                   "name": "Python",
                   "color": "#3572A5"
                 },
-                "size": 215255
+                "size": 220561
               },
               {
                 "node": {
                   "name": "Shell",
                   "color": "#89e051"
                 },
-                "size": 51198
+                "size": 51975
               },
               {
                 "node": {
@@ -3887,7 +4207,7 @@
                   "name": "Dockerfile",
                   "color": "#384d54"
                 },
-                "size": 3741
+                "size": 3562
               },
               {
                 "node": {
@@ -4243,7 +4563,7 @@
             "login": "github"
           },
           "isFork": false,
-          "stargazerCount": 13655,
+          "stargazerCount": 13673,
           "languages": {
             "edges": [
               {
@@ -4283,7 +4603,7 @@
             "login": "kubernetes"
           },
           "isFork": false,
-          "stargazerCount": 5432,
+          "stargazerCount": 5452,
           "languages": {
             "edges": [
               {
@@ -4291,7 +4611,7 @@
                   "name": "HTML",
                   "color": "#e34c26"
                 },
-                "size": 86055355
+                "size": 86041346
               },
               {
                 "node": {
@@ -4333,7 +4653,7 @@
                   "name": "Shell",
                   "color": "#89e051"
                 },
-                "size": 40615
+                "size": 43366
               },
               {
                 "node": {
@@ -5373,7 +5693,7 @@
             "login": "yasslab"
           },
           "isFork": false,
-          "stargazerCount": 68,
+          "stargazerCount": 69,
           "languages": {
             "edges": [
               {
@@ -5563,7 +5883,7 @@
             "login": "helmfile"
           },
           "isFork": false,
-          "stargazerCount": 5234,
+          "stargazerCount": 5238,
           "languages": {
             "edges": [
               {
@@ -5571,7 +5891,7 @@
                   "name": "Go",
                   "color": "#00ADD8"
                 },
-                "size": 2686922
+                "size": 2758758
               },
               {
                 "node": {
@@ -5585,7 +5905,7 @@
                   "name": "Go Template",
                   "color": "#00ADD8"
                 },
-                "size": 24576
+                "size": 24634
               },
               {
                 "node": {
@@ -5842,7 +6162,7 @@
             "login": "celery"
           },
           "isFork": false,
-          "stargazerCount": 786,
+          "stargazerCount": 787,
           "languages": {
             "edges": [
               {
@@ -5889,7 +6209,7 @@
             "login": "axllent"
           },
           "isFork": false,
-          "stargazerCount": 11006,
+          "stargazerCount": 11131,
           "languages": {
             "edges": [
               {
@@ -5897,28 +6217,28 @@
                   "name": "Go",
                   "color": "#00ADD8"
                 },
-                "size": 1467558
+                "size": 1544713
               },
               {
                 "node": {
                   "name": "Vue",
                   "color": "#41b883"
                 },
-                "size": 223329
+                "size": 227679
               },
               {
                 "node": {
                   "name": "JavaScript",
                   "color": "#f1e05a"
                 },
-                "size": 100642
+                "size": 119890
               },
               {
                 "node": {
                   "name": "SCSS",
                   "color": "#c6538c"
                 },
-                "size": 10894
+                "size": 11404
               },
               {
                 "node": {
@@ -6284,7 +6604,7 @@
             "login": "domainaware"
           },
           "isFork": false,
-          "stargazerCount": 1319,
+          "stargazerCount": 1323,
           "languages": {
             "edges": [
               {
@@ -6292,7 +6612,7 @@
                   "name": "Python",
                   "color": "#3572A5"
                 },
-                "size": 3040916
+                "size": 3045655
               },
               {
                 "node": {
@@ -7623,7 +7943,7 @@
             "login": "databus23"
           },
           "isFork": false,
-          "stargazerCount": 3523,
+          "stargazerCount": 3527,
           "languages": {
             "edges": [
               {
@@ -7631,7 +7951,7 @@
                   "name": "Go",
                   "color": "#00ADD8"
                 },
-                "size": 393130
+                "size": 397668
               },
               {
                 "node": {
@@ -8545,7 +8865,7 @@
             "login": "hashicorp"
           },
           "isFork": false,
-          "stargazerCount": 11157,
+          "stargazerCount": 11170,
           "languages": {
             "edges": [
               {
@@ -8553,35 +8873,35 @@
                   "name": "Go",
                   "color": "#00ADD8"
                 },
-                "size": 88849886
+                "size": 89270409
               },
               {
                 "node": {
                   "name": "Groovy",
                   "color": "#4298b8"
                 },
-                "size": 505611
+                "size": 505675
               },
               {
                 "node": {
                   "name": "HCL",
                   "color": "#844FBA"
                 },
-                "size": 381941
+                "size": 372920
               },
               {
                 "node": {
                   "name": "Makefile",
                   "color": "#427819"
                 },
-                "size": 59446
+                "size": 59660
               },
               {
                 "node": {
                   "name": "Shell",
                   "color": "#89e051"
                 },
-                "size": 54530
+                "size": 54924
               },
               {
                 "node": {
@@ -8641,7 +8961,7 @@
             "login": "aws"
           },
           "isFork": false,
-          "stargazerCount": 2163,
+          "stargazerCount": 2164,
           "languages": {
             "edges": [
               {
@@ -8974,7 +9294,7 @@
             "login": "hashicorp"
           },
           "isFork": false,
-          "stargazerCount": 11157,
+          "stargazerCount": 11170,
           "languages": {
             "edges": [
               {
@@ -8982,35 +9302,35 @@
                   "name": "Go",
                   "color": "#00ADD8"
                 },
-                "size": 88849886
+                "size": 89270409
               },
               {
                 "node": {
                   "name": "Groovy",
                   "color": "#4298b8"
                 },
-                "size": 505611
+                "size": 505675
               },
               {
                 "node": {
                   "name": "HCL",
                   "color": "#844FBA"
                 },
-                "size": 381941
+                "size": 372920
               },
               {
                 "node": {
                   "name": "Makefile",
                   "color": "#427819"
                 },
-                "size": 59446
+                "size": 59660
               },
               {
                 "node": {
                   "name": "Shell",
                   "color": "#89e051"
                 },
-                "size": 54530
+                "size": 54924
               },
               {
                 "node": {
@@ -9078,7 +9398,7 @@
                   "name": "HTML",
                   "color": "#e34c26"
                 },
-                "size": 1258290
+                "size": 1310421
               },
               {
                 "node": {
@@ -9178,7 +9498,7 @@
             "login": "cloudflare"
           },
           "isFork": false,
-          "stargazerCount": 1360,
+          "stargazerCount": 1365,
           "languages": {
             "edges": [
               {
@@ -9186,28 +9506,28 @@
                   "name": "Go",
                   "color": "#00ADD8"
                 },
-                "size": 22398575
+                "size": 24133401
               },
               {
                 "node": {
                   "name": "Shell",
                   "color": "#89e051"
                 },
-                "size": 1731305
+                "size": 1732448
               },
               {
                 "node": {
                   "name": "Go Template",
                   "color": "#00ADD8"
                 },
-                "size": 45551
+                "size": 59769
               },
               {
                 "node": {
                   "name": "Python",
                   "color": "#3572A5"
                 },
-                "size": 9017
+                "size": 9477
               },
               {
                 "node": {
@@ -9307,7 +9627,7 @@
             "login": "hashicorp"
           },
           "isFork": false,
-          "stargazerCount": 11157,
+          "stargazerCount": 11170,
           "languages": {
             "edges": [
               {
@@ -9315,35 +9635,35 @@
                   "name": "Go",
                   "color": "#00ADD8"
                 },
-                "size": 88849886
+                "size": 89270409
               },
               {
                 "node": {
                   "name": "Groovy",
                   "color": "#4298b8"
                 },
-                "size": 505611
+                "size": 505675
               },
               {
                 "node": {
                   "name": "HCL",
                   "color": "#844FBA"
                 },
-                "size": 381941
+                "size": 372920
               },
               {
                 "node": {
                   "name": "Makefile",
                   "color": "#427819"
                 },
-                "size": 59446
+                "size": 59660
               },
               {
                 "node": {
                   "name": "Shell",
                   "color": "#89e051"
                 },
-                "size": 54530
+                "size": 54924
               },
               {
                 "node": {
@@ -9403,7 +9723,7 @@
             "login": "FairwindsOps"
           },
           "isFork": false,
-          "stargazerCount": 2609,
+          "stargazerCount": 2610,
           "languages": {
             "edges": [
               {
@@ -9464,7 +9784,7 @@
             "login": "FairwindsOps"
           },
           "isFork": false,
-          "stargazerCount": 2609,
+          "stargazerCount": 2610,
           "languages": {
             "edges": [
               {
@@ -9525,7 +9845,7 @@
             "login": "FairwindsOps"
           },
           "isFork": false,
-          "stargazerCount": 2609,
+          "stargazerCount": 2610,
           "languages": {
             "edges": [
               {
@@ -9586,7 +9906,7 @@
             "login": "argoproj"
           },
           "isFork": false,
-          "stargazerCount": 17109,
+          "stargazerCount": 17143,
           "languages": {
             "edges": [
               {
@@ -9594,28 +9914,28 @@
                   "name": "Go",
                   "color": "#00ADD8"
                 },
-                "size": 7188728
+                "size": 8481397
               },
               {
                 "node": {
                   "name": "TypeScript",
                   "color": "#3178c6"
                 },
-                "size": 847152
+                "size": 884970
               },
               {
                 "node": {
                   "name": "Nix",
                   "color": "#7e7eff"
                 },
-                "size": 118621
+                "size": 118660
               },
               {
                 "node": {
                   "name": "Makefile",
                   "color": "#427819"
                 },
-                "size": 59780
+                "size": 59632
               },
               {
                 "node": {
@@ -9636,21 +9956,21 @@
                   "name": "Shell",
                   "color": "#89e051"
                 },
-                "size": 24697
+                "size": 21102
               },
               {
                 "node": {
                   "name": "Dockerfile",
                   "color": "#384d54"
                 },
-                "size": 11794
+                "size": 11368
               },
               {
                 "node": {
                   "name": "JavaScript",
                   "color": "#f1e05a"
                 },
-                "size": 6369
+                "size": 6540
               },
               {
                 "node": {
@@ -10921,7 +11241,7 @@
             "login": "python-social-auth"
           },
           "isFork": false,
-          "stargazerCount": 927,
+          "stargazerCount": 928,
           "languages": {
             "edges": [
               {
@@ -10929,14 +11249,14 @@
                   "name": "Python",
                   "color": "#3572A5"
                 },
-                "size": 2104759
+                "size": 2357007
               },
               {
                 "node": {
                   "name": "Dockerfile",
                   "color": "#384d54"
                 },
-                "size": 993
+                "size": 994
               }
             ]
           }
@@ -10961,7 +11281,7 @@
             "login": "python-social-auth"
           },
           "isFork": false,
-          "stargazerCount": 927,
+          "stargazerCount": 928,
           "languages": {
             "edges": [
               {
@@ -10969,14 +11289,14 @@
                   "name": "Python",
                   "color": "#3572A5"
                 },
-                "size": 2104759
+                "size": 2357007
               },
               {
                 "node": {
                   "name": "Dockerfile",
                   "color": "#384d54"
                 },
-                "size": 993
+                "size": 994
               }
             ]
           }
@@ -12478,7 +12798,7 @@
             "login": "elwerene"
           },
           "isFork": false,
-          "stargazerCount": 315,
+          "stargazerCount": 316,
           "languages": {
             "edges": [
               {
@@ -12579,7 +12899,7 @@
             "login": "kawamataryo"
           },
           "isFork": false,
-          "stargazerCount": 318,
+          "stargazerCount": 316,
           "languages": {
             "edges": [
               {
@@ -13801,7 +14121,7 @@
             "login": "Rigellute"
           },
           "isFork": false,
-          "stargazerCount": 19437,
+          "stargazerCount": 19450,
           "languages": {
             "edges": [
               {
@@ -14010,7 +14330,7 @@
             "login": "typeorm"
           },
           "isFork": false,
-          "stargazerCount": 36683,
+          "stargazerCount": 36687,
           "languages": {
             "edges": [
               {
@@ -14018,14 +14338,28 @@
                   "name": "TypeScript",
                   "color": "#3178c6"
                 },
-                "size": 10741861
+                "size": 10802944
+              },
+              {
+                "node": {
+                  "name": "CSS",
+                  "color": "#663399"
+                },
+                "size": 27132
               },
               {
                 "node": {
                   "name": "JavaScript",
                   "color": "#f1e05a"
                 },
-                "size": 21787
+                "size": 23051
+              },
+              {
+                "node": {
+                  "name": "MDX",
+                  "color": "#fcb32c"
+                },
+                "size": 20108
               },
               {
                 "node": {
@@ -14601,7 +14935,7 @@
             "login": "serverless"
           },
           "isFork": false,
-          "stargazerCount": 46932,
+          "stargazerCount": 46937,
           "languages": {
             "edges": [
               {
@@ -14609,14 +14943,21 @@
                   "name": "JavaScript",
                   "color": "#f1e05a"
                 },
-                "size": 13910904
+                "size": 14944657
               },
               {
                 "node": {
                   "name": "Go",
                   "color": "#00ADD8"
                 },
-                "size": 558333
+                "size": 660345
+              },
+              {
+                "node": {
+                  "name": "Shell",
+                  "color": "#89e051"
+                },
+                "size": 77397
               },
               {
                 "node": {
@@ -14627,17 +14968,10 @@
               },
               {
                 "node": {
-                  "name": "Shell",
-                  "color": "#89e051"
-                },
-                "size": 37084
-              },
-              {
-                "node": {
                   "name": "Python",
                   "color": "#3572A5"
                 },
-                "size": 35432
+                "size": 36051
               },
               {
                 "node": {
@@ -14655,17 +14989,17 @@
               },
               {
                 "node": {
+                  "name": "Makefile",
+                  "color": "#427819"
+                },
+                "size": 2334
+              },
+              {
+                "node": {
                   "name": "Ruby",
                   "color": "#701516"
                 },
                 "size": 1995
-              },
-              {
-                "node": {
-                  "name": "Makefile",
-                  "color": "#427819"
-                },
-                "size": 1902
               },
               {
                 "node": {
@@ -14934,7 +15268,7 @@
             "login": "getmoto"
           },
           "isFork": false,
-          "stargazerCount": 8756,
+          "stargazerCount": 8766,
           "languages": {
             "edges": [
               {
@@ -14942,7 +15276,7 @@
                   "name": "Python",
                   "color": "#3572A5"
                 },
-                "size": 27672768
+                "size": 28329246
               },
               {
                 "node": {
@@ -15560,7 +15894,7 @@
             "login": "championswimmer"
           },
           "isFork": false,
-          "stargazerCount": 1765,
+          "stargazerCount": 1764,
           "languages": {
             "edges": [
               {
