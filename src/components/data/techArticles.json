@@ -822,6 +822,16 @@
       ]
     },
     {
+      "title": "Codex Remoteでスクリプトからturnを作成する",
+      "url": "https://zenn.dev/yktakaha4/articles/start_codex_remote_turn",
+      "publishedAt": "2026-08-30T03:12:57.898Z",
+      "likes": 2,
+      "publisher": "zenn",
+      "tags": [
+        "Codex"
+      ]
+    },
+    {
       "title": "住宅の有線LANの速度を計測する",
       "url": "https://zenn.dev/yktakaha4/articles/measure_wired_lan_speed_in_house",
       "publishedAt": "2026-04-01T13:44:22.892Z",
@@ -851,16 +861,6 @@
       "publisher": "zenn",
       "tags": [
         "mysqltuner"
-      ]
-    },
-    {
-      "title": "Codex Remoteでスクリプトからturnを作成する",
-      "url": "https://zenn.dev/yktakaha4/articles/start_codex_remote_turn",
-      "publishedAt": "2026-08-30T03:12:57.898Z",
-      "likes": 1,
-      "publisher": "zenn",
-      "tags": [
-        "Codex"
       ]
     },
     {
