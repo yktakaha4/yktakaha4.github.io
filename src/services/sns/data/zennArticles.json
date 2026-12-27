@@ -1228,7 +1228,7 @@
       "principal_type": "Publication",
       "pinned_by_publication": false,
       "pinned_by_user": false,
-      "liked_count": 23,
+      "liked_count": 24,
       "is_suspending_private": false,
       "title": "AWS+EKSで稼働するWebアプリにSorryページを設計・実装する",
       "user": {
