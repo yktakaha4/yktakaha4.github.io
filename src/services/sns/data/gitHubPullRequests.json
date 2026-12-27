@@ -1443,7 +1443,7 @@
             "login": "argoproj"
           },
           "isFork": false,
-          "stargazerCount": 2408,
+          "stargazerCount": 2410,
           "languages": {
             "edges": [
               {
@@ -1458,7 +1458,7 @@
                   "name": "Shell",
                   "color": "#89e051"
                 },
-                "size": 33547
+                "size": 35061
               },
               {
                 "node": {
@@ -2889,7 +2889,7 @@
             "login": "zenn-dev"
           },
           "isFork": false,
-          "stargazerCount": 746,
+          "stargazerCount": 747,
           "languages": {
             "edges": [
               {
@@ -3018,7 +3018,7 @@
             "login": "grafana"
           },
           "isFork": false,
-          "stargazerCount": 3786,
+          "stargazerCount": 3806,
           "languages": {
             "edges": [
               {
@@ -3026,7 +3026,7 @@
                   "name": "Go",
                   "color": "#00ADD8"
                 },
-                "size": 13647549
+                "size": 13648578
               },
               {
                 "node": {
@@ -3522,7 +3522,7 @@
             "login": "github"
           },
           "isFork": false,
-          "stargazerCount": 13688,
+          "stargazerCount": 13692,
           "languages": {
             "edges": [
               {
@@ -3530,7 +3530,7 @@
                   "name": "Go",
                   "color": "#00ADD8"
                 },
-                "size": 988958
+                "size": 990652
               },
               {
                 "node": {
@@ -4350,7 +4350,7 @@
             "login": "GoogleCloudPlatform"
           },
           "isFork": false,
-          "stargazerCount": 981,
+          "stargazerCount": 982,
           "languages": {
             "edges": [
               {
@@ -4358,49 +4358,49 @@
                   "name": "Go Template",
                   "color": "#00ADD8"
                 },
-                "size": 7093644
+                "size": 8591371
               },
               {
                 "node": {
                   "name": "Go",
                   "color": "#00ADD8"
                 },
-                "size": 2309599
+                "size": 2341695
               },
               {
                 "node": {
                   "name": "Python",
                   "color": "#3572A5"
                 },
-                "size": 224546
+                "size": 184838
               },
               {
                 "node": {
                   "name": "Shell",
                   "color": "#89e051"
                 },
-                "size": 52056
+                "size": 46282
               },
               {
                 "node": {
                   "name": "HCL",
                   "color": "#844FBA"
                 },
-                "size": 19615
+                "size": 21709
               },
               {
                 "node": {
                   "name": "Starlark",
                   "color": "#76d275"
                 },
-                "size": 18449
+                "size": 18559
               },
               {
                 "node": {
                   "name": "Makefile",
                   "color": "#427819"
                 },
-                "size": 7971
+                "size": 8161
               },
               {
                 "node": {
@@ -4763,7 +4763,7 @@
             "login": "github"
           },
           "isFork": false,
-          "stargazerCount": 13688,
+          "stargazerCount": 13692,
           "languages": {
             "edges": [
               {
@@ -4771,7 +4771,7 @@
                   "name": "Go",
                   "color": "#00ADD8"
                 },
-                "size": 988958
+                "size": 990652
               },
               {
                 "node": {
@@ -4803,7 +4803,7 @@
             "login": "kubernetes"
           },
           "isFork": false,
-          "stargazerCount": 5461,
+          "stargazerCount": 5466,
           "languages": {
             "edges": [
               {
@@ -4811,7 +4811,7 @@
                   "name": "HTML",
                   "color": "#e34c26"
                 },
-                "size": 94225571
+                "size": 94236834
               },
               {
                 "node": {
@@ -6083,7 +6083,7 @@
             "login": "helmfile"
           },
           "isFork": false,
-          "stargazerCount": 5252,
+          "stargazerCount": 5251,
           "languages": {
             "edges": [
               {
@@ -6091,7 +6091,7 @@
                   "name": "Go",
                   "color": "#00ADD8"
                 },
-                "size": 2894338
+                "size": 2937109
               },
               {
                 "node": {
@@ -6409,7 +6409,7 @@
             "login": "axllent"
           },
           "isFork": false,
-          "stargazerCount": 11240,
+          "stargazerCount": 11298,
           "languages": {
             "edges": [
               {
@@ -6804,7 +6804,7 @@
             "login": "domainaware"
           },
           "isFork": false,
-          "stargazerCount": 1327,
+          "stargazerCount": 1329,
           "languages": {
             "edges": [
               {
@@ -8143,7 +8143,7 @@
             "login": "databus23"
           },
           "isFork": false,
-          "stargazerCount": 3536,
+          "stargazerCount": 3537,
           "languages": {
             "edges": [
               {
@@ -8151,7 +8151,7 @@
                   "name": "Go",
                   "color": "#00ADD8"
                 },
-                "size": 474570
+                "size": 501796
               },
               {
                 "node": {
@@ -9065,7 +9065,7 @@
             "login": "hashicorp"
           },
           "isFork": false,
-          "stargazerCount": 11182,
+          "stargazerCount": 11185,
           "languages": {
             "edges": [
               {
@@ -9094,7 +9094,7 @@
                   "name": "Makefile",
                   "color": "#427819"
                 },
-                "size": 59886
+                "size": 60019
               },
               {
                 "node": {
@@ -9494,7 +9494,7 @@
             "login": "hashicorp"
           },
           "isFork": false,
-          "stargazerCount": 11182,
+          "stargazerCount": 11185,
           "languages": {
             "edges": [
               {
@@ -9523,7 +9523,7 @@
                   "name": "Makefile",
                   "color": "#427819"
                 },
-                "size": 59886
+                "size": 60019
               },
               {
                 "node": {
@@ -9698,7 +9698,7 @@
             "login": "cloudflare"
           },
           "isFork": false,
-          "stargazerCount": 1367,
+          "stargazerCount": 1368,
           "languages": {
             "edges": [
               {
@@ -9827,7 +9827,7 @@
             "login": "hashicorp"
           },
           "isFork": false,
-          "stargazerCount": 11182,
+          "stargazerCount": 11185,
           "languages": {
             "edges": [
               {
@@ -9856,7 +9856,7 @@
                   "name": "Makefile",
                   "color": "#427819"
                 },
-                "size": 59886
+                "size": 60019
               },
               {
                 "node": {
@@ -9923,7 +9923,7 @@
             "login": "FairwindsOps"
           },
           "isFork": false,
-          "stargazerCount": 2618,
+          "stargazerCount": 2622,
           "languages": {
             "edges": [
               {
@@ -9984,7 +9984,7 @@
             "login": "FairwindsOps"
           },
           "isFork": false,
-          "stargazerCount": 2618,
+          "stargazerCount": 2622,
           "languages": {
             "edges": [
               {
@@ -10045,7 +10045,7 @@
             "login": "FairwindsOps"
           },
           "isFork": false,
-          "stargazerCount": 2618,
+          "stargazerCount": 2622,
           "languages": {
             "edges": [
               {
@@ -10106,7 +10106,7 @@
             "login": "argoproj"
           },
           "isFork": false,
-          "stargazerCount": 17170,
+          "stargazerCount": 17182,
           "languages": {
             "edges": [
               {
@@ -10114,14 +10114,14 @@
                   "name": "Go",
                   "color": "#00ADD8"
                 },
-                "size": 8826158
+                "size": 9103157
               },
               {
                 "node": {
                   "name": "TypeScript",
                   "color": "#3178c6"
                 },
-                "size": 898368
+                "size": 914197
               },
               {
                 "node": {
@@ -10170,7 +10170,7 @@
                   "name": "JavaScript",
                   "color": "#f1e05a"
                 },
-                "size": 6540
+                "size": 6783
               },
               {
                 "node": {
@@ -11441,7 +11441,7 @@
             "login": "python-social-auth"
           },
           "isFork": false,
-          "stargazerCount": 930,
+          "stargazerCount": 931,
           "languages": {
             "edges": [
               {
@@ -11481,7 +11481,7 @@
             "login": "python-social-auth"
           },
           "isFork": false,
-          "stargazerCount": 930,
+          "stargazerCount": 931,
           "languages": {
             "edges": [
               {
@@ -14321,7 +14321,7 @@
             "login": "Rigellute"
           },
           "isFork": false,
-          "stargazerCount": 19456,
+          "stargazerCount": 19448,
           "languages": {
             "edges": [
               {
@@ -14530,7 +14530,7 @@
             "login": "typeorm"
           },
           "isFork": false,
-          "stargazerCount": 36704,
+          "stargazerCount": 36738,
           "languages": {
             "edges": [
               {
@@ -14538,7 +14538,7 @@
                   "name": "TypeScript",
                   "color": "#3178c6"
                 },
-                "size": 10802944
+                "size": 10805085
               },
               {
                 "node": {
@@ -15135,7 +15135,7 @@
             "login": "serverless"
           },
           "isFork": false,
-          "stargazerCount": 46933,
+          "stargazerCount": 46931,
           "languages": {
             "edges": [
               {
@@ -15443,7 +15443,7 @@
                   "name": "JavaScript",
                   "color": "#f1e05a"
                 },
-                "size": 7780672
+                "size": 7854722
               }
             ]
           }
@@ -15468,7 +15468,7 @@
             "login": "getmoto"
           },
           "isFork": false,
-          "stargazerCount": 8775,
+          "stargazerCount": 8783,
           "languages": {
             "edges": [
               {
@@ -15476,7 +15476,7 @@
                   "name": "Python",
                   "color": "#3572A5"
                 },
-                "size": 28402903
+                "size": 28403825
               },
               {
                 "node": {
